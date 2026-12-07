@@ -10,6 +10,6 @@ Project Proposal
 - 🎥 **Presentation: ** [Watch on YouTube](https://youtu.be/N9RAijPJXFM?si=cHXYAxPf50b6TLzV)
 - 💼 **Project announcement for project: ** [Read on LinkedIn](https://lnkd.in/p/gDcMDrtF)
 
-
+Sprint 1
 - 🎥 **Presentation Sprint 1: ** [Watch on YouTube](https://youtu.be/wlzHGkZMMQw)
 - 💼 **Project announcement for Sprint 1: ** [Read on LinkedIn](https://lnkd.in/p/g_2CHX_C)
