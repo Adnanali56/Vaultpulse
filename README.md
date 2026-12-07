@@ -6,5 +6,10 @@ Most financial apps fail when you need them most: they freeze when network signa
 [![YouTube](https://img.shields.io/badge/YouTube-Demo%20Video-red?logo=youtube)](https://youtu.be/wlzHGkZMMQw)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Project%20Post-blue?logo=linkedin)](https://lnkd.in/p/g_2CHX_C)
 
+Project Proposal
+- 🎥 **Presentation: ** [Watch on YouTube](https://youtu.be/N9RAijPJXFM?si=cHXYAxPf50b6TLzV)
+- 💼 **Project announcement for project: ** [Read on LinkedIn](https://lnkd.in/p/gDcMDrtF)
+
+
 - 🎥 **Presentation Sprint 1: ** [Watch on YouTube](https://youtu.be/wlzHGkZMMQw)
-- 💼 **Project announcement: ** [Read on LinkedIn](https://lnkd.in/p/g_2CHX_C)
+- 💼 **Project announcement for Sprint 1: ** [Read on LinkedIn](https://lnkd.in/p/g_2CHX_C)
