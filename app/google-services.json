@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "182596704928",
+    "project_id": "vaultpulse-e410c",
+    "storage_bucket": "vaultpulse-e410c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:182596704928:android:482e33c319821cc40607c5",
+        "android_client_info": {
+          "package_name": "com.example.vaultpulse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM3HTin4y8BmT78MFlnrly-KJAeNxJrS4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
